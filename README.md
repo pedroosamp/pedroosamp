@@ -30,15 +30,6 @@ I'm interested in backend engineering, automation, and AI-powered solutions. I a
 
 **Integrations:** REST APIs, Discord API, OpenAI API, WhatsApp integrations, webhooks and automation.
 
-## 💡 What I'm Interested In
-
-- Building scalable backend systems
-- Exploring AI, LLMs, and intelligent agents
-- Developing integrations and automated workflows
-- Designing clean and maintainable architectures
-- Game Development and Game Programming
-- Contributing to open-source projects
-
 ## 🧠 Development Approach
 
 - **AI-assisted development:** I use AI to explore solutions, generate implementations, and accelerate development.
